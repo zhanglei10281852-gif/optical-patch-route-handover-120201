@@ -1,0 +1,13 @@
+{
+  "note": "分支 B 的接收端回报：先验证的 display2 备用路 L1-RX（t2）正式接手，唯一备用 RX 由 display2 实接。对应 controls.peerReady。",
+  "events": [
+    {
+      "kind": "mount",
+      "asset": "display2",
+      "ports": ["L1", "RX"],
+      "at": 7,
+      "end": "peer",
+      "source": "device-report"
+    }
+  ]
+}

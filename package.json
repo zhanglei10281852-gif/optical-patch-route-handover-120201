@@ -6,7 +6,14 @@
   "engines": {
     "node": "22.x"
   },
+  "bin": {
+    "optical": "./bin/optical.mjs"
+  },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "analyze": "node bin/optical.mjs analyze",
+    "status": "node bin/optical.mjs status",
+    "simulate": "node bin/optical.mjs simulate",
+    "demo": "node scripts/demo.mjs"
   }
 }

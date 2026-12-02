@@ -1,0 +1,13 @@
+{
+  "note": "接收端（远端 peer 面）实际落位回报：display1 接管新配线组 L0-RX 的接收端已就位。对应 inputs/case.json 的 controls.peerReadyDisplay1。",
+  "events": [
+    {
+      "kind": "mount",
+      "asset": "display1",
+      "ports": ["L0", "RX"],
+      "at": 7,
+      "end": "peer",
+      "source": "device-report"
+    }
+  ]
+}

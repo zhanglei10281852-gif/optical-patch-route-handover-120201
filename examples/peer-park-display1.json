@@ -1,0 +1,13 @@
+{
+  "note": "设备归还回报：park 只确认所列那组实物端口 L0/R0 的归还，不代表 RX 或其他端口。对应 controls.peerPark。",
+  "events": [
+    {
+      "kind": "park",
+      "asset": "display1",
+      "ports": ["L0", "R0"],
+      "at": 8,
+      "end": "peer",
+      "source": "device-report"
+    }
+  ]
+}
