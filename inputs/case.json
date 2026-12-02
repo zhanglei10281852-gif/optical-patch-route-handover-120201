@@ -1,0 +1,227 @@
+{
+  "labels": {
+    "faceA": [
+      "A",
+      "B"
+    ],
+    "faceB": [
+      "B",
+      "A"
+    ],
+    "ports": [
+      "L0",
+      "L1",
+      "R0",
+      "R1",
+      "RX"
+    ]
+  },
+  "candidates": [
+    {
+      "id": "direct",
+      "routes": [
+        [
+          "L0",
+          "R0"
+        ],
+        [
+          "L1",
+          "R1"
+        ]
+      ]
+    },
+    {
+      "id": "mirrored",
+      "routes": [
+        [
+          "L0",
+          "R1"
+        ],
+        [
+          "L1",
+          "R0"
+        ]
+      ]
+    }
+  ],
+  "assets": {
+    "display1": {
+      "uses": [
+        "L0",
+        "R0"
+      ]
+    },
+    "display2": {
+      "wants": [
+        "L1",
+        "R1"
+      ],
+      "backup": [
+        "L1",
+        "RX"
+      ]
+    },
+    "display3": {
+      "wants": [
+        "L0",
+        "R0"
+      ]
+    }
+  },
+  "history": [
+    [
+      "mount",
+      "display1",
+      "L0",
+      "R0",
+      0
+    ],
+    [
+      "chooseAck",
+      "near",
+      "B",
+      "p2",
+      3
+    ],
+    [
+      "peerLost",
+      "far",
+      3
+    ],
+    [
+      "detent",
+      "near",
+      "B",
+      "p2",
+      4
+    ]
+  ],
+  "observations": [
+    [
+      "probe",
+      "t1",
+      "L1",
+      "R1",
+      "forward",
+      "p1",
+      [
+        1,
+        2
+      ],
+      2
+    ],
+    [
+      "probe",
+      "t1",
+      "R1",
+      "L1",
+      "return",
+      "p2",
+      [
+        4,
+        5
+      ],
+      2
+    ],
+    [
+      "probe",
+      "t2",
+      "L1",
+      "RX",
+      "forward",
+      "p2",
+      [
+        5,
+        6
+      ],
+      3
+    ],
+    [
+      "probe",
+      "t2",
+      "RX",
+      "L1",
+      "return",
+      "p2",
+      [
+        5,
+        6
+      ],
+      3
+    ],
+    [
+      "probe",
+      "t3",
+      "L0",
+      "RX",
+      "forward",
+      "p2",
+      [
+        6,
+        7
+      ],
+      2
+    ],
+    [
+      "probe",
+      "t3",
+      "RX",
+      "L0",
+      "return",
+      "p2",
+      [
+        6,
+        7
+      ],
+      2
+    ]
+  ],
+  "localArt": {
+    "remoteCanTestIndependent": [
+      "RX"
+    ],
+    "shared": [
+      "R0",
+      "R1"
+    ],
+    "mode": "mirrored-unclear"
+  },
+  "requests": {
+    "moveDisplay1": [
+      "L0",
+      "RX"
+    ],
+    "releaseOld": "R0"
+  },
+  "controls": {
+    "peerReady": [
+      "mount",
+      "display2",
+      "L1",
+      "RX",
+      7
+    ],
+    "peerPark": [
+      "park",
+      "display1",
+      "L0",
+      "R0",
+      8
+    ],
+    "late": [
+      "detent",
+      "near",
+      "A",
+      "p1",
+      2
+    ],
+    "peerReadyDisplay1": [
+      "mount",
+      "display1",
+      "L0",
+      "RX",
+      7
+    ],
+    "alternateRequestsAreBranches": true
+  }
+}
